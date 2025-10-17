@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="ComboBox for Acc and Rel Cons">
+        <lightning-combobox 
+            label="Accounts"
+            options={options}
+            value={value}
+            onchange={handleAccChange}
+            placeholder="Select Account">
+        </lightning-combobox>
+
+    </lightning-card>
+    <template if:true={cardVisible}>
+    <lightning-card title="Data Table for Related Contacts">
+        <div style:height="200px">
+            
+            <lightning-datatable
+                key-field="Id"
+                data={data}
+                columns={columns}>
+            </lightning-datatable>
+            
+        </div>
+    </lightning-card>
+    </template>
+    
+</template>

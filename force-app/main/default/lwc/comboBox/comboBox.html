@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="ComboBox demo">
+        <lightning-combobox
+            label="Students"
+            options={options}
+            value={value}
+            onchange={handleChange}
+            placeholder="Select Student">
+        </lightning-combobox>
+    </lightning-card>
+    <lightning-card>
+        <p>{value}</p>
+    </lightning-card>
+    
+</template>

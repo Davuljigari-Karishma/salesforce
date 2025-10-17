@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Fetching Account Details using @wire">
+        <div class="slds-m-around_medium">
+            <template if:true={accountDetails}>
+                <template for:each={accountDetails} for:item="acc">
+                    <p key={acc.Id}>{acc.Name} - {acc.Industry}</p>
+                </template>
+            </template> 
+        </div>
+    </lightning-card>
+    
+</template>

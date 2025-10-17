@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Fwetch Account susing Imperative Apex">
+        <lightning-button label="Fetch Accounts" variant="brand" onclick={handleClick}></lightning-button>
+
+        <template if:true={accountDetails}>
+            <template for:each={accountDetails} for:item="acc">
+                <p key={acc.Id}> {acc.Name} - {acc.Industry}</p>
+            </template>
+        </template>
+
+    </lightning-card>
+    
+</template>

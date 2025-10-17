@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Get and Delete Records">
+        <template if:true={accountDetails}>
+            <div class="slds-m-around_medium">
+                <p>AccountName : {accountName} </p>
+                <p>Phone : {phone} </p>
+                <p>Industry : {industry} </p>
+                <p> Owner : {owner} </p>
+            </div>
+        </template>
+    </lightning-card>
+    <lightning-button label="Delete" icon-name="utility-delete" icon-position="right" variant="destructive" onclick={handleDelete}></lightning-button>
+
+    
+</template>

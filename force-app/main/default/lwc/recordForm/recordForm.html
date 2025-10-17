@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Lightining Record Default Mode">
+        <!-- <lightning-record-form 
+            object-api-name={ObjectName}
+            columns="2"
+            layout-type="Full">
+        </lightning-record-form> -->
+        <lightning-record-form
+                object-api-name={object_name}
+                record-id={recordId}
+                fields={fields}
+                columns="2"
+                mode="edit">
+        </lightning-record-form>
+    </lightning-card>
+    
+</template>
